@@ -1,0 +1,20 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+}
+
+.candidate {
+    display: inline-block;
+    margin: 15px;
+}
+
+.candidate img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
